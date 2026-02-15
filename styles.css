@@ -1,0 +1,142 @@
+/* Overall Setting */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background-color: white;
+  color: #333;
+  line-height: 1.5;
+}
+
+header {
+  background-color: #a3b18a;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+/* Navigation Bar */
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+section {
+  padding: 30px;
+}
+
+/* Month Box */
+#months ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+#months li {
+  background-color: #dde5b6;
+  padding: 15px;
+  list-style: none;
+  width: 45%;
+  border-radius: 10px;
+}
+
+/* Link Color */
+a {
+  color: #3a5a40;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #555;
+}
+
+/* Flower Images */
+.flower-images {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.flower-images img {
+  width: 48%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #555;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #a3b18a;
+  color: white;
+}
+
+/* Form */
+form {
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+input,
+textarea,
+button {
+  margin-top: 10px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+button {
+  background-color: #588157;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Javascript Toggle */
+.hidden {
+  display: none;
+}
+
+/* mobile responsive */
+@media (max-width: 600px) {
+
+  #months li {
+    width: 100%;
+  }
+
+  .flower-images-jan {
+    flex-direction: column;
+  }
+
+  .flower-images-jan img {
+    width: 100%;
+  }
+
+  header {
+    font-size: 14px;
+  }
+}
